@@ -11,6 +11,6 @@ Develop branch is an optional branch that could be used for developing new versi
 # Deleting branches
 Feature branches should be deleted after merging. One can easily do it using GitHub GUI or alternatively using command line:
 
-   git push origin -d <branch name>
+    git push origin -d <branch name>
 
 Develop branch can also be deleted or reset to latest master commit and pushed with force option.
