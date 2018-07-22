@@ -19,3 +19,6 @@ Feature branches should be deleted after merging. One can easily do it using Git
     git push origin -d <branch name>
 
 Develop branch can also be deleted or reset to latest master commit and pushed with force option.
+
+# Library versioning
+TBD
