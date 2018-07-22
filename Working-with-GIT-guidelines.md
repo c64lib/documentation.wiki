@@ -8,6 +8,11 @@ The general rule is that we do not work directly on master branch - for each fea
 # Develop branch
 Develop branch is an optional branch that could be used for developing new version of library. When this option is chosen (it should be chosen for complex releases, for simple tasks we probably don't need it at all), all feature branches that are indented to be in this forthcoming release should be started from develop branch and should be merged (with rebase and fast forward, as mentioned earlier) to develop branch. When release is ready, develop branch should be rebased and merged with fast forward option to the master branch.
 
+# Feature branch
+For each feature or bugfix being developed a feature branch should be created. It should start from either master or develop branch (if develop branch exists) and each piece of development should be committed and pushed there.
+
+For each feature or branch there should be an issue existing in one of the projects associated with given repository. Each issue has ID that is displayed as #<number> (i.e.: #10). Each feature branch name should follow that ID in following form: `ISSUE-<number>` (i.e.: `ISSUE-10`).
+
 # Deleting branches
 Feature branches should be deleted after merging. One can easily do it using GitHub GUI or alternatively using command line:
 
