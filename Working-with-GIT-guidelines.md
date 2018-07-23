@@ -11,7 +11,13 @@ Develop branch is an optional branch that could be used for developing new versi
 # Feature branch
 For each feature or bugfix being developed a feature branch should be created. It should start from either master or develop branch (if develop branch exists) and each piece of development should be committed and pushed there.
 
-For each feature or branch there should be an issue existing in one of the projects associated with given repository. Each issue has ID that is displayed as #<number> (i.e.: #10). Each feature branch name should follow that ID in following form: `ISSUE-<number>` (i.e.: `ISSUE-10`).
+For each feature or branch there should be an issue existing in one of the projects associated with given repository. Each issue has ID that is displayed as #<number> (i.e.: #10). Each feature branch name should follow that ID in following form: `<ID>-<number>` (i.e.: `CPR-10`).
+
+Each repository has following ID assigned:
+* `CMN` - c64lib/common
+* `CHIP` - c64lib/chipset
+* `TEXT` - c64lib/text
+* `CPR` - c64lib/copper64
 
 # Deleting branches
 Feature branches should be deleted after merging. One can easily do it using GitHub GUI or alternatively using command line:
