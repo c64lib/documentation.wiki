@@ -1,2 +1,2 @@
 * [Working with GIT guidelines](Working-with-GIT-guidelines)
-* [Libraries](Libraries)
+* [Libraries description](Libraries-description)
