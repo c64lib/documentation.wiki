@@ -1,1 +1,1 @@
-_The `c64lib` project WIKI_
+`The c64lib project WIKI:` [Blog](https://maciejmalecki.github.io/blog/) - [Org](https://github.com/c64lib) - [Travis-CI](https://travis-ci.org/c64lib)
