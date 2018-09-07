@@ -1,4 +1,3 @@
-# Libraries descriptions
 The `c64lib` project consists of multiple libraries. Each library is hosted as separate GitHub repository and have corresponding Travis-CI entry defined (see: https://travis-ci.org/c64lib).
 
 There are following core libraries:
