@@ -13,4 +13,5 @@ There are following application libraries:
 
 # Library dependencies
 The following diagram describes dependencies between internal libraries of `c64lib` project.
+
 ![Image dependencies](https://github.com/c64lib/documentation/blob/master/img/Library%20dependencies.png)
