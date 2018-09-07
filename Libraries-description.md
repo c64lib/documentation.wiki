@@ -17,6 +17,8 @@ The following diagram describes dependencies between internal libraries of `c64l
 ![Image dependencies](https://github.com/c64lib/documentation/blob/master/img/Library%20dependencies.png)
 
 # Build status
+Here are the statuses of builds executed per library by Travis-CI. Only `master` branch is presented here.
+
 * [common](https://github.com/c64lib/common) - [![Build Status](https://travis-ci.org/c64lib/common.svg?branch=master)](https://travis-ci.org/c64lib/common)
 * [chipset](https://github.com/c64lib/chipset) - [![Build Status](https://travis-ci.org/c64lib/chipset.svg?branch=master)](https://travis-ci.org/c64lib/chipset)
 * [text](https://github.com/c64lib/text) - [![Build Status](https://travis-ci.org/c64lib/text.svg?branch=master)](https://travis-ci.org/c64lib/text)
