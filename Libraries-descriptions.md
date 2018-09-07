@@ -11,7 +11,7 @@ There are following application libraries:
 * [copper64](https://github.com/c64lib/copper64) - utility library that makes raster interrupt programming on VIC-II pleasant and easy.
 
 # Library dependencies
-The following diagram describes dependencies between internal libraries of `c64lib` project.
+The following diagram describes dependencies between internal libraries of `c64lib` project. There is also an excellent `64spec` testing library used and shown as external reference.
 
 ![Image dependencies](https://github.com/c64lib/documentation/blob/master/img/Library%20dependencies.png)
 
