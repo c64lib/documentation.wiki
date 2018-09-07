@@ -1,1 +1,1 @@
-e
+![Image dependencies](https://github.com/c64lib/documentation/blob/master/img/Library%20dependencies.png)
