@@ -1,4 +1,4 @@
-Welcome to the documentation wiki!
+# Welcome to the documentation!
+_Use side menu to access wiki pages_
 
-Important pages:
-* [Working with GIT guidelines](Working-with-GIT-guidelines)
+![c64lib](https://github.com/c64lib/documentation/blob/master/img/c64lib-avatar.jpg)
