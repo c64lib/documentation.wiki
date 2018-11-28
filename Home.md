@@ -1,4 +1,7 @@
 # Welcome to the c64lib documentation!
+
+`CI status:`
+
 [![Build Status](https://travis-ci.org/c64lib/common.svg?branch=master)](https://travis-ci.org/c64lib/common)
 [![Build Status](https://travis-ci.org/c64lib/chipset.svg?branch=master)](https://travis-ci.org/c64lib/chipset)
 [![Build Status](https://travis-ci.org/c64lib/text.svg?branch=master)](https://travis-ci.org/c64lib/text)
